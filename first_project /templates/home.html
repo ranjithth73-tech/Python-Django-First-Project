@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+Home
+{% endblock %}
+{% load static %}
+
+{% block content %}
+
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img class="d-block w-100" src="{% static 'images/car1.jpg' %}" alt="First slide">
+    </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="{% static 'images/car2.jpg' %}" alt="Second slide">
+    </div>
+    <div class="carousel-item">
+      <img class="d-block w-100" src="{% static 'images/car3.jpg' %}" alt="Third slide">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+
+<div class="container my-5">
+    <div class="row text-center g-4">
+        <div class="col-md-4">
+            <div class="p-4 bg-light rounded shadow-sm h-100">
+                <h4 class="text-primary">Find a Doctor</h4>
+                <p class="text-muted">Browse our directory of experienced specialists and medical staff.</p>
+                <a href="{% url 'doctors' %}" class="btn btn-outline-primary">Search Doctors</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 bg-light rounded shadow-sm h-100">
+                <h4 class="text-primary">Book an Appointment</h4>
+                <p class="text-muted">Schedule your visit with a specialist at a time that's convenient for you.</p>
+                <a href="{% url 'booking' %}" class="btn btn-primary">Book Now</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 bg-light rounded shadow-sm h-100">
+                <h4 class="text-primary">Our Departments</h4>
+                <p class="text-muted">Discover our state-of-the-art departments and comprehensive services.</p>
+                <a href="{% url 'department' %}" class="btn btn-outline-primary">View Departments</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <img src="{% static 'images/hos-img.jpg' %}" class="img-fluid rounded shadow-lg" alt="Hospital Building">
+        </div>
+        <div class="col-lg-6 mt-4 mt-lg-0">
+            <h2 class="display-5 fw-bold">Compassionate Care, Advanced Medicine</h2>
+            <p class="lead">For over 50 years, our hospital has been a pillar of health in the community. We combine state-of-the-art technology with compassionate, patient-centered care to provide the best possible outcomes for every individual.</p>
+            <p>Our dedicated team of doctors, nurses, and staff are committed to your well-being. We offer a full spectrum of services, from emergency care to specialized treatments.</p>
+            <a href="{% url 'about' %}" class="btn btn-primary btn-lg mt-3">Read Our Story</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

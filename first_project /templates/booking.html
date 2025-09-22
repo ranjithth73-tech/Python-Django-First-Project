@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% load crispy_forms_tags %}
+
+{% block title%}
+Booking
+{% endblock  %}
+
+{% block content %}
+<h2 class="text-center display-5">Make An Appoinment </h2>
+<hr>
+<div class="container w-50 text-center p-3 my-5 bg-transparent border border-white" style="box-shadow:2px 2px 10px 3px; border-radius:7px">
+<form action="" method="POST">
+    {% csrf_token %}
+    {{ form|crispy}}
+    <br>
+    <button class="btn btn-primary mb-5" type="submit">Submit</button>
+</form>
+</div>
+{% endblock  %}

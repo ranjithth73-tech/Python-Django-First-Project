@@ -1,0 +1,12 @@
+html {
+  scroll-behavior: smooth;
+}
+
+h2{
+    color:rgb(51, 207, 31);
+}
+.footer-nav .nav-link:hover {
+      color: #ffffff !important; 
+      text-decoration: underline; 
+      transition: color 0.3s ease-in-out, text-decoration 0.3s ease-in-out; 
+    }

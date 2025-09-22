@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title%}
+About
+{% endblock %}
+
+{% load static %}
+
+{% block content %}
+<h2>About Page</h2>
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <h2 class="display-4 text-center fw-bold mb-4">Our Commitment to Your Health</h2>
+            <p class="lead text-center text-muted mb-5">Driven by a mission to provide exceptional healthcare, our hospital has grown to become a leader in medical innovation and patient care.</p>
+
+            <div class="row align-items-center mb-5">
+                <div class="col-md-6">
+                     <img src="{% static 'images/doc-team.jpeg' %}" class="img-fluid rounded shadow" alt="Hospital Team"> 
+                </div>
+                <div class="col-md-6 mt-4 mt-md-0">
+                    <h3 class="fw-bold">Our History</h3>
+                    <p>Established in 1975, our hospital started as a small community clinic with a handful of dedicated doctors. Today, we are a comprehensive medical center offering a wide range of specialized services, all while maintaining our founding principles of compassion and community-focused care.</p>
+                </div>
+            </div>
+
+            <h3 class="fw-bold text-center mb-4">Our Core Values</h3>
+            <div class="row text-center g-4">
+                <div class="col-md-4">
+                    <div class="card p-3 shadow-sm h-100">
+                        <h4 class="text-primary">Compassion</h4>
+                        <p class="text-muted">We treat every patient with empathy, respect, and kindness.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 shadow-sm h-100">
+                        <h4 class="text-primary">Excellence</h4>
+                        <p class="text-muted">We are committed to delivering the highest standard of medical care.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 shadow-sm h-100">
+                        <h4 class="text-primary">Integrity</h4>
+                        <p class="text-muted">We operate with honesty and transparency in all our actions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
